@@ -1,4 +1,4 @@
-﻿# docker-security-hardening-lab
+# docker-security-hardening-lab
 
 Hands-on Docker hardening lab comparing an insecure baseline stack against a hardened web stack with before/after verification artifacts.
 

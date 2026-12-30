@@ -1,4 +1,4 @@
-﻿services:
+services:
   web:
     image: nginx:latest
     container_name: insecure-web

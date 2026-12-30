@@ -1,6 +1,6 @@
-﻿=== id ===
+=== id ===
 uid=0(root) gid=0(root) groups=0(root)
 === docker ps -a ===
 CONTAINER ID   IMAGE          COMMAND                  CREATED         STATUS         PORTS                                     NAMES
-88ba0467e419   nginx:latest   "/docker-entrypoint.ΓÇª"   3 minutes ago   Up 3 minutes   0.0.0.0:8080->80/tcp, [::]:8080->80/tcp   insecure-web
+88ba0467e419   nginx:latest   "/docker-entrypoint...."   3 minutes ago   Up 3 minutes   0.0.0.0:8080->80/tcp, [::]:8080->80/tcp   insecure-web
 
